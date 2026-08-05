@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Historical and modern supernatural encounter records from the Yokai Archive.">
+    <title>Records - Yokai Archive (妖怪アーカイブ)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;500;600&family=Noto+Serif+JP:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="loader" class="loader-overlay" aria-hidden="true">
+        <div class="loader-content">
+            <div class="loader-logo"><span>妖怪</span> Archive</div>
+            <div class="loader-line-container">
+                <div class="loader-line"></div>
+            </div>
+        </div>
+    </div>
+    <a href="#main" class="skip-link">Skip to main content</a>
+    <header>
+        <nav class="container nav-container" aria-label="Main">
+            <a href="index.html" class="logo"><span>妖怪</span> Archive</a>
+            <button type="button" class="mobile-menu-btn" aria-label="Open menu" aria-controls="primary-menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="primary-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="creatures.html">Creatures</a></li>
+                <li><a href="records.html" class="active" aria-current="page">Records</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" class="page-main">
+        <section class="records-header">
+            <h1>Records</h1>
+            <p>Documented encounters with the supernatural</p>
+        </section>
+
+        <section class="timeline-container" aria-label="Encounter timeline">
+            <div class="timeline-scroll-area">
+                <div class="timeline-wrapper">
+                    <div class="timeline-line"></div>
+                    <div class="timeline-items">
+                        <!-- 1886 (above) -->
+                        <div class="timeline-item above" data-index="0">
+                            <div class="dossier-card" id="dossier-1886" aria-hidden="true" role="region" aria-labelledby="trigger-1886">
+                                <div class="dossier-border-corners">
+                                    <span class="corner tl"></span><span class="corner tr"></span>
+                                    <span class="corner bl"></span><span class="corner br"></span>
+                                </div>
+                                <div class="dossier-watermark">極秘</div>
+                                <div class="dossier-header">
+                                    <span class="dossier-jp-title">記録</span>
+                                    <span class="dossier-en-title">/ ARCHIVE RECORD</span>
+                                </div>
+                                <div class="dossier-meta">
+                                    <span class="dossier-id">ARCHIVE NO. 001</span>
+                                    <span class="dossier-year">1886</span>
+                                </div>
+                                <div class="dossier-location">Remote Mountain Village</div>
+                                <div class="dossier-stamp-container">
+                                    <div class="dossier-stamp">
+                                        <span class="stamp-jp">分類</span>
+                                        <span class="stamp-en">Mass Disappearance</span>
+                                    </div>
+                                </div>
+                                <p class="dossier-desc">"An entire village of 200 inhabitants vanished overnight, leaving only untouched meals and warm beds as evidence of their sudden disappearance."</p>
+                                <div class="dossier-footer">
+                                    <span class="dossier-status">STATUS: UNRESOLVED</span>
+                                </div>
+                            </div>
+                            <button class="timeline-trigger" id="trigger-1886" aria-expanded="false" aria-controls="dossier-1886">
+                                <span class="timeline-year">1886</span>
+                                <span class="timeline-dot-wrapper">
+                                    <span class="timeline-dot"></span>
+                                    <span class="timeline-dot-pulse"></span>
+                                </span>
+                            </button>
+                        </div>
+
+                        <!-- 1901 (below) -->
+                        <div class="timeline-item below" data-index="1">
+                            <div class="dossier-card" id="dossier-1901" aria-hidden="true" role="region" aria-labelledby="trigger-1901">
+                                <div class="dossier-border-corners">
+                                    <span class="corner tl"></span><span class="corner tr"></span>
+                                    <span class="corner bl"></span><span class="corner br"></span>
+                                </div>
+                                <div class="dossier-watermark">極秘</div>
+                                <div class="dossier-header">
+                                    <span class="dossier-jp-title">記録</span>
+                                    <span class="dossier-en-title">/ ARCHIVE RECORD</span>
+                                </div>
+                                <div class="dossier-meta">
+                                    <span class="dossier-id">ARCHIVE NO. 002</span>
+                                    <span class="dossier-year">1901</span>
+                                </div>
+                                <div class="dossier-location">Ancient Temple</div>
+                                <div class="dossier-stamp-container">
+                                    <div class="dossier-stamp">
+                                        <span class="stamp-jp">分類</span>
+                                        <span class="stamp-en">Unexplained Phenomenon</span>
+                                    </div>
+                                </div>
+                                <p class="dossier-desc">"Temple bells rang continuously for three days without any visible cause or wind to move them, stopping abruptly at dawn on the fourth day."</p>
+                                <div class="dossier-footer">
+                                    <span class="dossier-status">STATUS: UNRESOLVED</span>
+                                </div>
+                            </div>
+                            <button class="timeline-trigger" id="trigger-1901" aria-expanded="false" aria-controls="dossier-1901">
+                                <span class="timeline-year">1901</span>
+                                <span class="timeline-dot-wrapper">
+                                    <span class="timeline-dot"></span>
+                                    <span class="timeline-dot-pulse"></span>
+                                </span>
+                            </button>
+                        </div>
+
+                        <!-- 1947 (above) -->
+                        <div class="timeline-item above" data-index="2">
+                            <div class="dossier-card" id="dossier-1947" aria-hidden="true" role="region" aria-labelledby="trigger-1947">
+                                <div class="dossier-border-corners">
+                                    <span class="corner tl"></span><span class="corner tr"></span>
+                                    <span class="corner bl"></span><span class="corner br"></span>
+                                </div>
+                                <div class="dossier-watermark">極秘</div>
+                                <div class="dossier-header">
+                                    <span class="dossier-jp-title">記録</span>
+                                    <span class="dossier-en-title">/ ARCHIVE RECORD</span>
+                                </div>
+                                <div class="dossier-meta">
+                                    <span class="dossier-id">ARCHIVE NO. 003</span>
+                                    <span class="dossier-year">1947</span>
+                                </div>
+                                <div class="dossier-location">Northern Forest</div>
+                                <div class="dossier-stamp-container">
+                                    <div class="dossier-stamp">
+                                        <span class="stamp-jp">分類</span>
+                                        <span class="stamp-en">Mysterious Footprints</span>
+                                    </div>
+                                </div>
+                                <p class="dossier-desc">"Strange footprints appeared in fresh snow, appearing and disappearing as if the creature could appear and vanish at will, leading nowhere."</p>
+                                <div class="dossier-footer">
+                                    <span class="dossier-status">STATUS: UNRESOLVED</span>
+                                </div>
+                            </div>
+                            <button class="timeline-trigger" id="trigger-1947" aria-expanded="false" aria-controls="dossier-1947">
+                                <span class="timeline-year">1947</span>
+                                <span class="timeline-dot-wrapper">
+                                    <span class="timeline-dot"></span>
+                                    <span class="timeline-dot-pulse"></span>
+                                </span>
+                            </button>
+                        </div>
+
+                        <!-- 1983 (below) -->
+                        <div class="timeline-item below" data-index="3">
+                            <div class="dossier-card" id="dossier-1983" aria-hidden="true" role="region" aria-labelledby="trigger-1983">
+                                <div class="dossier-border-corners">
+                                    <span class="corner tl"></span><span class="corner tr"></span>
+                                    <span class="corner bl"></span><span class="corner br"></span>
+                                </div>
+                                <div class="dossier-watermark">極秘</div>
+                                <div class="dossier-header">
+                                    <span class="dossier-jp-title">記録</span>
+                                    <span class="dossier-en-title">/ ARCHIVE RECORD</span>
+                                </div>
+                                <div class="dossier-meta">
+                                    <span class="dossier-id">ARCHIVE NO. 004</span>
+                                    <span class="dossier-year">1983</span>
+                                </div>
+                                <div class="dossier-location">Coastal Fishing Village</div>
+                                <div class="dossier-stamp-container">
+                                    <div class="dossier-stamp">
+                                        <span class="stamp-jp">分類</span>
+                                        <span class="stamp-en">Ghostly Lights</span>
+                                    </div>
+                                </div>
+                                <p class="dossier-desc">"Fishermen reported seeing mysterious lights dancing above the water on foggy nights, disappearing when approached and reappearing when they returned to shore."</p>
+                                <div class="dossier-footer">
+                                    <span class="dossier-status">STATUS: UNRESOLVED</span>
+                                </div>
+                            </div>
+                            <button class="timeline-trigger" id="trigger-1983" aria-expanded="false" aria-controls="dossier-1983">
+                                <span class="timeline-year">1983</span>
+                                <span class="timeline-dot-wrapper">
+                                    <span class="timeline-dot"></span>
+                                    <span class="timeline-dot-pulse"></span>
+                                </span>
+                            </button>
+                        </div>
+
+                        <!-- 1999 (above) -->
+                        <div class="timeline-item above" data-index="4">
+                            <div class="dossier-card" id="dossier-1999" aria-hidden="true" role="region" aria-labelledby="trigger-1999">
+                                <div class="dossier-border-corners">
+                                    <span class="corner tl"></span><span class="corner tr"></span>
+                                    <span class="corner bl"></span><span class="corner br"></span>
+                                </div>
+                                <div class="dossier-watermark">極秘</div>
+                                <div class="dossier-header">
+                                    <span class="dossier-jp-title">記録</span>
+                                    <span class="dossier-en-title">/ ARCHIVE RECORD</span>
+                                </div>
+                                <div class="dossier-meta">
+                                    <span class="dossier-id">ARCHIVE NO. 005</span>
+                                    <span class="dossier-year">1999</span>
+                                </div>
+                                <div class="dossier-location">Abandoned School</div>
+                                <div class="dossier-stamp-container">
+                                    <div class="dossier-stamp">
+                                        <span class="stamp-jp">分類</span>
+                                        <span class="stamp-en">Apparition Sighting</span>
+                                    </div>
+                                </div>
+                                <p class="dossier-desc">"Multiple witnesses reported seeing a woman in white walking the halls at midnight, leaving no footprints and vanishing when approached."</p>
+                                <div class="dossier-footer">
+                                    <span class="dossier-status">STATUS: UNRESOLVED</span>
+                                </div>
+                            </div>
+                            <button class="timeline-trigger" id="trigger-1999" aria-expanded="false" aria-controls="dossier-1999">
+                                <span class="timeline-year">1999</span>
+                                <span class="timeline-dot-wrapper">
+                                    <span class="timeline-dot"></span>
+                                    <span class="timeline-dot-pulse"></span>
+                                </span>
+                            </button>
+                        </div>
+
+                        <!-- 2015 (below) -->
+                        <div class="timeline-item below" data-index="5">
+                            <div class="dossier-card" id="dossier-2015" aria-hidden="true" role="region" aria-labelledby="trigger-2015">
+                                <div class="dossier-border-corners">
+                                    <span class="corner tl"></span><span class="corner tr"></span>
+                                    <span class="corner bl"></span><span class="corner br"></span>
+                                </div>
+                                <div class="dossier-watermark">極秘</div>
+                                <div class="dossier-header">
+                                    <span class="dossier-jp-title">記録</span>
+                                    <span class="dossier-en-title">/ ARCHIVE RECORD</span>
+                                </div>
+                                <div class="dossier-meta">
+                                    <span class="dossier-id">ARCHIVE NO. 006</span>
+                                    <span class="dossier-year">2015</span>
+                                </div>
+                                <div class="dossier-location">Mountain Shrine</div>
+                                <div class="dossier-stamp-container">
+                                    <div class="dossier-stamp">
+                                        <span class="stamp-jp">分類</span>
+                                        <span class="stamp-en">Animal Disturbance</span>
+                                    </div>
+                                </div>
+                                <p class="dossier-desc">"Animals in the surrounding forest exhibited extreme fear and agitation for several nights, refusing to approach the shrine despite being offered food."</p>
+                                <div class="dossier-footer">
+                                    <span class="dossier-status">STATUS: UNRESOLVED</span>
+                                </div>
+                            </div>
+                            <button class="timeline-trigger" id="trigger-2015" aria-expanded="false" aria-controls="dossier-2015">
+                                <span class="timeline-year">2015</span>
+                                <span class="timeline-dot-wrapper">
+                                    <span class="timeline-dot"></span>
+                                    <span class="timeline-dot-pulse"></span>
+                                </span>
+                            </button>
+                        </div>
+
+                        <!-- 2026 (above) -->
+                        <div class="timeline-item above" data-index="6">
+                            <div class="dossier-card" id="dossier-2026" aria-hidden="true" role="region" aria-labelledby="trigger-2026">
+                                <div class="dossier-border-corners">
+                                    <span class="corner tl"></span><span class="corner tr"></span>
+                                    <span class="corner bl"></span><span class="corner br"></span>
+                                </div>
+                                <div class="dossier-watermark">極秘</div>
+                                <div class="dossier-header">
+                                    <span class="dossier-jp-title">記録</span>
+                                    <span class="dossier-en-title">/ ARCHIVE RECORD</span>
+                                </div>
+                                <div class="dossier-meta">
+                                    <span class="dossier-id">ARCHIVE NO. 007</span>
+                                    <span class="dossier-year">2026</span>
+                                </div>
+                                <div class="dossier-location">Modern City Park</div>
+                                <div class="dossier-stamp-container">
+                                    <div class="dossier-stamp">
+                                        <span class="stamp-jp">分類</span>
+                                        <span class="stamp-en">Recent Sighting</span>
+                                    </div>
+                                </div>
+                                <p class="dossier-desc">"Multiple independent witnesses reported seeing a fox-like creature with multiple tails disappearing into shadows near the old fountain at twilight."</p>
+                                <div class="dossier-footer">
+                                    <span class="dossier-status">STATUS: UNRESOLVED</span>
+                                </div>
+                            </div>
+                            <button class="timeline-trigger" id="trigger-2026" aria-expanded="false" aria-controls="dossier-2026">
+                                <span class="timeline-year">2026</span>
+                                <span class="timeline-dot-wrapper">
+                                    <span class="timeline-dot"></span>
+                                    <span class="timeline-dot-pulse"></span>
+                                </span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span>妖怪</span> Archive
+            </div>
+            <p class="footer-quote">"Preserving the whispers of the unseen world."</p>
+            <p class="footer-copyright">&copy; 2026 Yokai Archive. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" defer></script>
+    <script src="js/script.js" defer></script>
+</body>
+</html>
