@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Yokai Archive — explore Japanese folklore spirits, creatures, and documented supernatural records.">
+    <title>Yokai Archive (妖怪アーカイブ)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;500;600&family=Noto+Serif+JP:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="loader" class="loader-overlay" aria-hidden="true">
+        <div class="loader-content">
+            <div class="loader-logo"><span>妖怪</span> Archive</div>
+            <div class="loader-line-container">
+                <div class="loader-line"></div>
+            </div>
+        </div>
+    </div>
+    <a href="#main" class="skip-link">Skip to main content</a>
+    <header>
+        <nav class="container nav-container" aria-label="Main">
+            <a href="index.html" class="logo"><span>妖怪</span> Archive</a>
+            <button type="button" class="mobile-menu-btn" aria-label="Open menu" aria-controls="primary-menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="primary-menu">
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                <li><a href="creatures.html">Creatures</a></li>
+                <li><a href="records.html">Records</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span>妖怪アーカイブ</span>
+                    <span>YOKAI ARCHIVE</span>
+                </h1>
+                <p class="hero-subtitle">"Every legend leaves behind a record."</p>
+                <a href="creatures.html" class="cta-button">Explore Archives →</a>
+            </div>
+            <div class="hero-bg" aria-hidden="true">
+                <div class="moon"></div>
+                <div class="fog"></div>
+                <div class="paper-texture"></div>
+                <div class="floating-particles"></div>
+                <div class="japanese-pattern"></div>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="container">
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-number">1,247</div>
+                        <p class="stat-label">Known Spirits</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">89</div>
+                        <p class="stat-label">Ancient Records</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">12</div>
+                        <p class="stat-label">Sacred Regions</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured">
+            <div class="container featured-inner">
+                <h2 class="section-title">Featured Yokai</h2>
+                <div class="featured-cards">
+                    <div class="featured-card">
+                        <div class="featured-card-image">
+                            <img src="images/featured1.svg" alt="Kitsune">
+                        </div>
+                        <div class="featured-card-content">
+                            <h3 class="featured-card-title">Kitsune</h3>
+                            <p class="featured-card-description">Fox spirits known for their intelligence and magical abilities, particularly their ability to assume human form.</p>
+                            <a href="creatures.html" class="featured-card-button">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="featured-card">
+                        <div class="featured-card-image">
+                            <img src="images/featured2.svg" alt="Tengu">
+                        </div>
+                        <div class="featured-card-content">
+                            <h3 class="featured-card-title">Tengu</h3>
+                            <p class="featured-card-description">Bird-like creatures known for their mastery of martial arts and mischievous nature.</p>
+                            <a href="creatures.html" class="featured-card-button">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="featured-card">
+                        <div class="featured-card-image">
+                            <img src="images/featured3.svg" alt="Oni">
+                        </div>
+                        <div class="featured-card-content">
+                            <h3 class="featured-card-title">Oni</h3>
+                            <p class="featured-card-description">Powerful ogre-like creatures known for their incredible strength and fearsome appearance.</p>
+                            <a href="creatures.html" class="featured-card-button">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span>妖怪</span> Archive
+            </div>
+            <p class="footer-quote">"Preserving the whispers of the unseen world."</p>
+            <p class="footer-copyright">&copy; 2026 Yokai Archive. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" defer></script>
+    <script src="js/script.js" defer></script>
+</body>
+</html>
